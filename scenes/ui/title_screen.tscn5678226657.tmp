@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bhggny86ohdda"]
+
+[ext_resource type="Script" uid="uid://dvksgswowfne8" path="res://scenes/ui/title_screen.gd" id="1_eb34j"]
+
+[node name="TitleScreen" type="Control" unique_id=1222777059]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_eb34j")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1858307532]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.19607843, 0.078431375, 0.078431375, 1)
+
+[node name="TitleBox" type="VBoxContainer" parent="." unique_id=285273718]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 28.0
+offset_bottom = 135.0
+grow_horizontal = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="TitleBox" unique_id=451813769]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "The Legend of Sealda
+"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="TitleBox" unique_id=1711141676]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72156864, 0.78039217, 0.8784314, 1)
+theme_override_font_sizes/font_size = 14
+text = "An \"OUGH\" Before Time"
+horizontal_alignment = 1
+
+[node name="PushMyButtons" type="Control" parent="." unique_id=429143892]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartButton" type="Button" parent="PushMyButtons" unique_id=171348478]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 166.0
+offset_right = 179.0
+offset_bottom = 198.0
+focus_neighbor_right = NodePath("../LoadButton")
+focus_neighbor_bottom = NodePath("../SettingsButton")
+text = "Start"
+
+[node name="LoadButton" type="Button" parent="PushMyButtons" unique_id=1768139262]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 166.0
+offset_right = 551.0
+offset_bottom = 198.0
+focus_neighbor_left = NodePath("../StartButton")
+focus_neighbor_bottom = NodePath("../QuitButton")
+focus_mode = 0
+disabled = true
+text = "Load"
+
+[node name="SettingsButton" type="Button" parent="PushMyButtons" unique_id=831849106]
+layout_mode = 0
+offset_left = 213.0
+offset_top = 216.0
+offset_right = 303.0
+offset_bottom = 248.0
+focus_neighbor_left = NodePath("../StartButton")
+focus_neighbor_right = NodePath("../QuitButton")
+focus_neighbor_bottom = NodePath("../CreditButton")
+focus_mode = 0
+disabled = true
+text = "Settings"
+
+[node name="CreditButton" type="Button" parent="PushMyButtons" unique_id=624424843]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 286.0
+offset_right = 365.0
+offset_bottom = 318.0
+focus_neighbor_left = NodePath("../SettingsButton")
+focus_neighbor_right = NodePath("../QuitButton")
+focus_mode = 0
+disabled = true
+text = "Credits"
+
+[node name="QuitButton" type="Button" parent="PushMyButtons" unique_id=829642051]
+layout_mode = 0
+offset_left = 337.0
+offset_top = 216.0
+offset_right = 427.0
+offset_bottom = 248.0
+focus_neighbor_left = NodePath("../SettingsButton")
+focus_neighbor_right = NodePath("../LoadButton")
+focus_neighbor_bottom = NodePath("../CreditButton")
+text = "Quit"
