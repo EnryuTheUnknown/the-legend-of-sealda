@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d35gnb3a1cbtn"]
+
+[ext_resource type="PackedScene" uid="uid://w4pdnrjjflyl" path="res://scenes/player/player.tscn" id="1_rpsm8"]
+
+[node name="TestingWhatever" type="Node2D" unique_id=1103746740]
+
+[node name="Floor" type="ColorRect" parent="." unique_id=146045552]
+offset_right = 960.0
+offset_bottom = 640.0
+color = Color(0.1764706, 0.2901961, 0.21176471, 1)
+
+[node name="Player" parent="." unique_id=2032910252 instance=ExtResource("1_rpsm8")]
+position = Vector2(480, 320)
