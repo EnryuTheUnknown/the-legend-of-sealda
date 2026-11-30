@@ -1,5 +1,7 @@
 extends Control
 
+const TEST_WHATEVER_PATH: String = "res://scenes/world/testing_whatever.tscn"
+
 @onready var start_button: Button = $PushMyButtons/StartButton
 @onready var quit_button: Button = $PushMyButtons/QuitButton
 
@@ -11,7 +13,9 @@ func _ready() -> void:
 
 
 func _start_my_game_i_pressed() -> void:
-	print("pressed start, no game tho rip")
+	var error: Error = get_tree().change_scene_to_file(TEST_WHATEVER_PATH)
+	if error != OK:
+		push_error("Scene wasnt able to load: %s (Fehler %d)" % [TEST_WHATEVER_PATH, error])
 
 
 func _quit_my_game_i_go() -> void:
