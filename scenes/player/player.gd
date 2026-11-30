@@ -93,7 +93,7 @@ func _on_sword_hitbox_area_entered(area: Area2D) -> void:
 		target.take_damage(sword_damage, global_position)
 
 
-# schild bei rechtsklick hochhalten und kurzes parier-fenster starten
+## schild bei rechtsklick hochhalten und kurzes parier-fenster starten
 func _handle_shield(delta: float) -> void:
 	if not Input.is_action_pressed("shield"):
 		if is_blocking:
