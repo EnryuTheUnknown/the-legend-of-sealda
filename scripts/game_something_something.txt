@@ -1,0 +1,3 @@
+Zelda type fighting + switching to turnbased with item.
+boss fights only turnbased || zelda fighting more like item farming
+leveling system only works with turnbased

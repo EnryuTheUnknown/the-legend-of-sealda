@@ -1,7 +1,10 @@
 [gd_scene format=3 uid="uid://w4pdnrjjflyl"]
 
-[ext_resource type="Texture2D" uid="uid://nwq76thir8qd" path="res://icon.svg" id="1_8afob"]
 [ext_resource type="Script" uid="uid://cxlhdqrefh2e0" path="res://scenes/player/player.gd" id="1_dovo2"]
+[ext_resource type="Texture2D" uid="uid://b8mcoqu65082s" path="res://resources/white_tile_32.tres" id="2_dovo2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6pn6l"]
+size = Vector2(28, 32)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6pn6l"]
 radius = 12.0
@@ -11,8 +14,37 @@ motion_mode = 1
 script = ExtResource("1_dovo2")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2086969875]
+self_modulate = Color(0, 0, 0.7529412, 1)
+texture = ExtResource("2_dovo2")
+
+[node name="ViewingDirection" type="Node2D" parent="." unique_id=2007081964]
+
+[node name="FacingIndicator" type="Sprite2D" parent="ViewingDirection" unique_id=1443652088]
+self_modulate = Color(12.2109785, 11.758335, 0, 1)
+position = Vector2(12, 0)
 scale = Vector2(0.25, 0.25)
-texture = ExtResource("1_8afob")
+texture = ExtResource("2_dovo2")
+
+[node name="SwordHitbox" type="Area2D" parent="ViewingDirection" unique_id=334023790]
+collision_layer = 0
+collision_mask = 4
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ViewingDirection/SwordHitbox" unique_id=2094172869]
+position = Vector2(28, 0)
+shape = SubResource("RectangleShape2D_6pn6l")
+
+[node name="Sword" type="Sprite2D" parent="ViewingDirection/SwordHitbox" unique_id=202620560]
+self_modulate = Color(0.8392157, 0.8235294, 0.87058824, 1)
+position = Vector2(28, 0)
+scale = Vector2(0.75, 0.25)
+texture = ExtResource("2_dovo2")
+
+[node name="Shield" type="Sprite2D" parent="ViewingDirection" unique_id=424681229]
+position = Vector2(18, 0)
+scale = Vector2(0.25, 0.75)
+texture = ExtResource("2_dovo2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1744451565]
 shape = SubResource("CircleShape2D_6pn6l")
