@@ -1,0 +1,21 @@
+[gd_resource type="TileSet" format=3 uid="uid://8anxojrtctn1"]
+
+[ext_resource type="Texture2D" uid="uid://b8mcoqu65082s" path="res://resources/white_tile_32.tres" id="1_82eod"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5tqsv"]
+texture = ExtResource("1_82eod")
+texture_region_size = Vector2i(32, 32)
+0:0/next_alternative_id = 4
+0:0/0 = 0
+0:0/1 = 1
+0:0/1/modulate = Color(0.23921569, 0.47843137, 0.2784314, 1)
+0:0/2 = 2
+0:0/2/modulate = Color(0.2901961, 0.30588236, 0.34117648, 1)
+0:0/3 = 3
+0:0/3/modulate = Color(0.47843137, 0.23137255, 0.23137255, 1)
+0:0/3/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[resource]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/1 = SubResource("TileSetAtlasSource_5tqsv")
